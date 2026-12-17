@@ -1,0 +1,12 @@
+{
+  "Mode": "Auto",
+  "AutoSource": "Sun",
+  "NightStart": "19:00",
+  "NightEnd": "06:00",
+  "City": "上海",
+  "Latitude": 31.2304,
+  "Longitude": 121.4737,
+  "SwitchMethod": "Auto",
+  "ApiUsable": null,
+  "TrayHintShown": false
+}
