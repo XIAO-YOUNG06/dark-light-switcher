@@ -1,8 +1,21 @@
 # 深色 / 浅色切换器（Dark-Light Switcher）
 
+![version](https://img.shields.io/badge/version-v1.5-blue) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
+
 一个给 Windows 10 / 11 用的**深色 / 浅色主题快速切换小工具**：一个看得见的小面板，一键切换；还能按**日出日落**或**固定时间**自动切换。纯 PowerShell + WinForms 编写，附带一个 C# 迷你启动器，**便携免安装**。
 
 > 切换时 **Windows 模式（系统、任务栏、开始菜单）** 与 **默认应用模式** 始终一起切换，两者保持一致。
+
+## ⬇️ 立即下载（便携免安装）
+
+| 下载方式 | 位置 |
+| --- | --- |
+| **直接下载（推荐）** | [**`DarkLightSwitcher-v1.5.zip`**](DarkLightSwitcher-v1.5.zip) —— 就在本仓库根目录，点一下即可下载 |
+| **GitHub Releases** | [Releases · v1.5](https://github.com/XIAO-YOUNG06/dark-light-switcher/releases/latest) |
+
+下载 zip 解压后，双击里面的 **`1-启动切换器.cmd`** 即可打开切换面板。纯绿色软件，**无需安装、不需要管理员权限**。
+
+> 不想下载 zip 也可以直接用仓库里的 [`dist/`](dist/) 文件夹，内容完全相同。
 
 ![面板预览](screenshots/panel.png)
 
@@ -20,7 +33,7 @@
 
 ## 快速开始
 
-1. 下载或克隆本仓库，进入 **`dist/`** 文件夹（成品包，已可直接运行）。
+1. 下载根目录的 **`DarkLightSwitcher-v1.5.zip`** 并解压（或直接用仓库里的 **`dist/`** 文件夹 / 克隆整个仓库）。
 2. 双击 **`1-启动切换器.cmd`**（等同于运行 `ThemeSwitcher.exe panel`）→ 弹出切换面板。
 3. 点 **「切换到深色」** 或 **「切换到浅色」** → 立刻生效。
 4. 需要自动切换：在面板下方「自动切换」下拉框里选 **「自动 · 按日出日落」** 或 **「自动 · 按固定时间」**。选完会自动把托盘程序启动到后台。
@@ -79,6 +92,7 @@ DarkLightSwitcher/
 ├─ README.md                 本文件
 ├─ LICENSE                   MIT 许可证
 ├─ .gitignore                忽略本地配置 / 日志等
+├─ DarkLightSwitcher-v1.5.zip 便携包（直接下载；即 dist/ 的压缩版，解压后双击 1-启动切换器.cmd）
 ├─ dist/                     成品包（开箱即用，复制走就能跑）
 │  ├─ ThemeSwitcher.exe     迷你启动器（C# 编译，静默拉起脚本，无黑框）
 │  ├─ ThemePanel.ps1         切换面板（主界面）
